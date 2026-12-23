@@ -31,12 +31,11 @@ function Home() {
   return (
     <Layout>
       {/* HERO */}
-      <section className="relative bg-cocoa-rays pt-28 pb-16 md:pt-32 md:pb-24 overflow-hidden">
+      <section className="nativity-home relative bg-cocoa-rays pb-16 md:pb-24 overflow-hidden">
         {/* Presépio ao fundo da abertura, sob véu na cor do tema */}
-        <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
-          <img src={presepioAsset.url} alt="" className="h-full w-full object-cover object-[50%_42%] opacity-[0.9]" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[color:var(--top-bg)] via-[color:var(--top-bg)]/75 to-[color:var(--top-bg)]/25" />
-          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[color:var(--top-bg)]/70" />
+        <div aria-hidden className="nativity-home-art pointer-events-none absolute overflow-hidden">
+          <img src={presepioAsset.url} alt="" fetchPriority="high" width={679} height={452} className="h-full w-full object-cover" />
+          <div className="nativity-home-veil absolute inset-0" />
         </div>
         <Garland className="pointer-events-none absolute inset-x-0 top-[68px] h-16 w-full" />
 
@@ -46,7 +45,7 @@ function Home() {
             <p className="eyebrow">Passira, Pernambuco</p>
           </div>
 
-          <h1 className="animate-fade-up font-display text-top text-[clamp(3rem,10vw,8.5rem)] leading-[0.95] mt-6 max-w-5xl" style={{ animationDelay: ".05s", fontWeight: 400 }}>
+          <h1 className="animate-fade-up font-display text-top text-[clamp(3rem,8vw,6.5rem)] leading-[0.95] mt-6 max-w-3xl" style={{ animationDelay: ".05s", fontWeight: 400 }}>
             O verdadeiro{" "}
             <em className="serif-italic-gold not-italic">
               <span className="italic">sabor</span>
