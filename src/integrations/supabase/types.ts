@@ -22,6 +22,7 @@ export type Database = {
           ordem: number
           url: string
         }
+        ComputedFields: never
         Insert: {
           alt?: string
           created_at?: string
@@ -52,6 +53,7 @@ export type Database = {
           preco_p2: number | null
           preco_p4: number | null
         }
+        ComputedFields: never
         Insert: {
           ativo?: boolean
           categoria: string
@@ -86,6 +88,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
