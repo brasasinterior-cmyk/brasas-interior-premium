@@ -155,25 +155,26 @@
 }
 
 /* Text helpers bound to the top surface */
-.nativity-home { padding-top: calc(68px + min(110vw, 480px) + 24px); }
-.nativity-home-art { top: 68px; left: 0; right: 0; height: min(110vw, 480px); }
+.nativity-home { padding-top: calc(92px + min(56vw, 220px) + 24px); }
+.nativity-home-art { top: 92px; left: 24px; right: 24px; height: min(56vw, 220px); border-radius: 16px; }
+.nativity-home-art img { object-fit: cover; object-position: center 42%; }
 .nativity-home-veil {
   background: linear-gradient(to bottom, transparent 80%, var(--top-bg));
 }
-.nativity-menu-art { margin-top: 68px; height: min(110vw, 480px); }
+.nativity-menu-art { margin: 92px 24px 0; width: calc(100% - 48px); height: min(56vw, 220px); object-fit: cover; object-position: center 42%; border-radius: 16px; }
 .nativity-menu-veil {
-  background: linear-gradient(to bottom, transparent calc(68px + min(88vw, 384px)), var(--cream) calc(68px + min(110vw, 480px) + 48px));
+  background: linear-gradient(to bottom, transparent calc(92px + min(56vw, 220px)), var(--cream) calc(116px + min(56vw, 220px)));
 }
-.nativity-menu-header { padding-top: calc(68px + min(110vw, 480px) + 24px); }
+.nativity-menu-header { padding-top: calc(92px + min(56vw, 220px) + 24px); }
 @media (min-width: 768px) {
   .nativity-home { padding-top: 128px; }
-  .nativity-home-art { inset: 0; height: 100%; }
-  .nativity-home-art img { object-fit: contain; object-position: right center; }
+  .nativity-home-art { top: 100px; left: auto; right: 40px; width: 36%; max-width: 440px; height: 260px; }
+  .nativity-home-art img { object-fit: cover; object-position: center 42%; }
   .nativity-home-veil {
-    background: linear-gradient(to right, var(--top-bg), color-mix(in oklab, var(--top-bg) 90%, transparent) 38%, transparent 75%);
+    background: linear-gradient(to right, color-mix(in oklab, var(--top-bg) 35%, transparent), transparent 35%);
   }
-  .nativity-menu-art { margin-top: 68px; height: 540px; width: 45%; margin-left: auto; object-position: right top; }
-  .nativity-menu-veil { background: color-mix(in oklab, var(--cream) 40%, transparent); }
+  .nativity-menu-art { margin: 100px 40px 0 auto; height: 260px; width: 36%; max-width: 440px; object-position: center 42%; }
+  .nativity-menu-veil { background: color-mix(in oklab, var(--cream) 20%, transparent); }
   .nativity-menu-header { padding-top: 128px; }
 }
 
