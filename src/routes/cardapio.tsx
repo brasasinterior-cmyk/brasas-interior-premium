@@ -4,7 +4,7 @@ import { Search, Plus, Minus, Flame, ChevronDown } from "lucide-react";
 import { Layout } from "@/components/Layout";
 import { Reveal } from "@/components/Reveal";
 import { Garland, HolidayOrnament, HolidayPill } from "@/components/HolidayTheme";
-import presepioAsset from "@/assets/presepio.jpg.asset.json";
+import presepioAsset from "@/assets/manjedoura-natal.jpeg.asset.json";
 import { CartBar, useCart } from "@/components/OrderCart";
 import { useQuery } from "@tanstack/react-query";
 import { productsQuery } from "@/lib/site-data";
@@ -58,7 +58,7 @@ function Cardapio() {
       <div className="menu-dark relative min-h-screen bg-[color:var(--cream)]">
       {/* Presépio ao fundo, sob véu escuro para manter tudo legível */}
       <div aria-hidden className="pointer-events-none fixed inset-0 z-0 overflow-hidden">
-        <img src={presepioAsset.url} alt="" fetchPriority="high" width={679} height={452} className="nativity-menu-art w-full object-contain md:h-full md:object-cover" />
+        <img src={presepioAsset.url} alt="" fetchPriority="high" width={416} height={738} className="nativity-menu-art w-full object-contain" />
         <div className="nativity-menu-veil absolute inset-0" />
       </div>
       <section className="nativity-menu-header relative pb-10 overflow-hidden">

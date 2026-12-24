@@ -4,7 +4,7 @@ import { Layout } from "@/components/Layout";
 import { Reveal } from "@/components/Reveal";
 import { Garland, HolidayOrnament, HolidayPill } from "@/components/HolidayTheme";
 import { WHATSAPP_URL } from "@/components/WhatsAppFloat";
-import presepioAsset from "@/assets/presepio.jpg.asset.json";
+import presepioAsset from "@/assets/manjedoura-natal.jpeg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -34,7 +34,7 @@ function Home() {
       <section className="nativity-home relative bg-cocoa-rays pb-16 md:pb-24 overflow-hidden">
         {/* Presépio ao fundo da abertura, sob véu na cor do tema */}
         <div aria-hidden className="nativity-home-art pointer-events-none absolute overflow-hidden">
-          <img src={presepioAsset.url} alt="" fetchPriority="high" width={679} height={452} className="h-full w-full object-cover" />
+          <img src={presepioAsset.url} alt="" fetchPriority="high" width={416} height={738} className="h-full w-full object-contain" />
           <div className="nativity-home-veil absolute inset-0" />
         </div>
         <Garland className="pointer-events-none absolute inset-x-0 top-[68px] h-16 w-full" />
